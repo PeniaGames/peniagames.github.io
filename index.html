@@ -231,10 +231,59 @@ box-shadow: 0 0 20px #ff1493;
 
 
 } /* TELEFON UYUMLULUGU BITISI */
+
+/* Yayın programı: mevcut giriş ekranı ve sosyal bağlantılar korunur. */
+body {
+    background: #170018;
+    padding-top: 0;
+}
+.site-giris {
+    position: relative;
+    min-height: 100vh;
+    box-sizing: border-box;
+    display: flow-root;
+    padding-top: 100px;
+    background: linear-gradient(rgba(10,0,20,.25), rgba(10,0,20,.45)), url("arka-plan.png") center / cover no-repeat;
+}
+@media screen and (min-width: 769px) {
+    .sosyal-butonlar { position: absolute; }
+}
+.yayin-programi {
+    box-sizing: border-box;
+    padding: 48px 16px 64px;
+    background: linear-gradient(180deg, #170018, #280d3b);
+    scroll-margin-top: 16px;
+}
+.yayin-programi h2 {
+    margin: 0 0 24px;
+    font-size: clamp(24px, 4vw, 36px);
+    color: #ffd5f2;
+}
+.yayin-programi a {
+    display: block;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.yayin-programi img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 14px;
+    box-shadow: 0 0 20px #9b267b;
+}
+@media screen and (max-width: 768px) {
+    .site-giris {
+        min-height: auto;
+        padding: 0 0 24px;
+        background: #170018 url("telefon-arka-plan.png") center top / cover no-repeat;
+    }
+    .yayin-programi { padding: 32px 12px 40px; }
+}
 </style>
 
 </head>
 <body>
+<div class="site-giris">
 
 <div class="profil-kart">
 
@@ -254,12 +303,20 @@ box-shadow: 0 0 20px #ff1493;
     <a href="https://www.youtube.com/@PeniaGamess" target="_blank">▶ YouTube</a>
     <a href="https://discord.gg/wEjx8cxNP" target="_blank">💬 Discord</a>
     <a href="https://www.instagram.com/penia_games/" target="_blank">📸 Instagram</a>
+    <a href="#yayin-programi">📅 Yayın Programı</a>
 </div>
 <div class="mail-iletisim">
     <p>💌 İletişim ve İş Birliği</p>
     <span>peniagames@hotmail.com</span>
 </div>
 </div>
+
+<section id="yayin-programi" class="yayin-programi" aria-labelledby="yayin-baslik">
+    <h2 id="yayin-baslik">Haftalık Canlı Yayın Programı</h2>
+    <a href="yayin-programi.webp" aria-label="Yayın programı afişini tam boy aç">
+        <img src="yayin-programi.webp" width="1672" height="941" alt="PeniaGamess: Pazartesi Albion Online, Salı Knight Online, Çarşamba Throne and Liberty, Perşembe Legend Online, Cuma Metin2, Cumartesi ücretsiz Steam oyunları. Yayınlar 14.00–18.00. Pazar tatil." loading="lazy">
+    </a>
+</section>
 
 </body>
 </html>
